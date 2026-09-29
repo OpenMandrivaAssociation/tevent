@@ -29,7 +29,7 @@ rm -Rf $GNUPGHOME \
 Name: tevent
 URL: https://tevent.samba.org/
 License: GPLv3
-Version:	0.17.1
+Version:	0.17.2
 %if "%beta" != ""
 Release:	0.%{beta}.1
 %else
@@ -44,8 +44,6 @@ Source2: samba-pubkey.asc
 %endif
 BuildRequires:	autoconf
 BuildRequires:	automake
-BuildRequires:	libtool-base
-BuildRequires:	slibtool
 BuildRequires: talloc-devel >= 2.0.6 python-talloc %{_lib}pytalloc-util-devel
 BuildRequires: pkgconfig(libtirpc)
 BuildRequires: pkgconfig(python3)
